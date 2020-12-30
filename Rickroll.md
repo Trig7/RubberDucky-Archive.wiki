@@ -1,0 +1,14 @@
+```
+REM AUTHOR: Eddie Devine
+REM TARGET: Windows 10
+REM DESCRIPTION: Opens Rick Astley's Never Gonna Give You Up on YouTube.
+REM DO NOT USE THIS SCRIPT FOR HARMFUL OR ILLEGAL PURPOSES
+
+DELAY 1000
+GUI r
+DELAY 500
+STRING cmd /c start https://www.youtube.com/watch?v=dQw4w9WgXcQ
+ENTER
+DELAY 3000
+STRING f
+```
