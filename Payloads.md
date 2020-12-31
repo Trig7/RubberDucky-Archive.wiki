@@ -1,3 +1,4 @@
+* [Hello World](https://github.com/Trig7/Ducky-Scripts/wiki/Hello-World)
 * [FLASH](https://github.com/Trig7/Ducky-Scripts/wiki/FLASH)
 * [Fake Update](https://github.com/Trig7/Ducky-Scripts/wiki/Fake-Update)
 * [Hotdog Wallpaper](https://github.com/Trig7/Ducky-Scripts/wiki/Hotdog-Wallpaper)
