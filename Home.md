@@ -1,1 +1,1 @@
-<h1>Please go to the Payloads page</h1>
+<a href="https://github.com/Trig7/Ducky-Scripts/wiki/Payloads"><h1>Please go to the Payloads page</h1></a>
