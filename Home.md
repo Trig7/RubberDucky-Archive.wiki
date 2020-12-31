@@ -1,1 +1,1 @@
-Welcome to the Ducky-Scripts wiki!
+<h1>Please go to the Payloads page</h1>
