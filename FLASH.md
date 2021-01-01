@@ -1,3 +1,4 @@
+Opens a webpage that flashes bright colors onto the user's screen.
 ```
 REM AUTHOR: Eddie Devine
 REM TARGET: Windows 10
