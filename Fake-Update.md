@@ -1,5 +1,5 @@
 The real credit goes to Enderman for creating the malware. I just designed a payload to download and install it with a bad USB.\
-Check out his channel [here](https://www.youtube.com/channel/UCWb-66XSFCV5vgKEbl22R6Q)
+Check out his channel [here](https://www.youtube.com/channel/UCWb-66XSFCV5vgKEbl22R6Q)\
 This payload disables Windows Defender and then downloads the virus through a Powershell.
 ```
 REM AUTHOR: Eddie Devine
