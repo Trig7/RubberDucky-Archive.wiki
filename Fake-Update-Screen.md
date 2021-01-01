@@ -1,4 +1,4 @@
-This payload uses [UpdateFaker.com](https://updatefaker.com/) to trick the user into thinking there computer is updating.
+This payload uses [fakeupdate.net](https://fakeupdate.net/) to trick the user into thinking their computer is updating.
 ```
 REM AUTHOR: Eddie Devine
 REM TARGET: Windows 10
