@@ -1,1 +1,1 @@
-Welcome to the Ducky-Scripts wiki!
+<h1>GO TO THE PAYLOADS PAGE</h1>
