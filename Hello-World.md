@@ -2,8 +2,7 @@
 
 This script prints "Hello World!" to the command line.
 
-What is the Run Box: [Run Box](https://www.computerhope.com/jargon/r/run.htm)
-
+What is the Run Box: [Run Box](https://www.computerhope.com/jargon/r/run.htm)\
 What is cmd: [Windows Command Prompt](https://www.lifewire.com/command-prompt-2625840)
 
 ```
