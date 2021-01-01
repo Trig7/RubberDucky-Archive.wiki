@@ -1,3 +1,4 @@
+Downloads a picture of hotdogs and uses MSpaint to set the image to the desktop background.
 ```
 REM AUTHOR: Eddie Devine
 REM TARGET: Windows 10
