@@ -1,4 +1,5 @@
 * [Hello World](https://github.com/Trig7/Ducky-Scripts/wiki/Hello-World)
+* [Disable Windows Defender](https://github.com/Trig7/Ducky-Scripts/wiki/Hello-World)
 * [FLASH](https://github.com/Trig7/Ducky-Scripts/wiki/FLASH)
 * [Fake Update Screen](https://github.com/Trig7/Ducky-Scripts/wiki/Fake-Update-Screen)
 * [Hotdog Wallpaper](https://github.com/Trig7/Ducky-Scripts/wiki/Hotdog-Wallpaper)
