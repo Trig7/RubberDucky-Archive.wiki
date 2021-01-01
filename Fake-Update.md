@@ -1,7 +1,8 @@
 The real credit goes to Enderman for creating the malware. I just designed a payload to download and install it with a bad USB.\
 Check out his channel [here](https://www.youtube.com/channel/UCWb-66XSFCV5vgKEbl22R6Q)\
 This payload disables Windows Defender and then downloads the virus through a Powershell.\
-[More info about WindowsUpdate.exe](https://www.youtube.com/watch?v=LxTLfbD7t5I)
+[More info about WindowsUpdate.exe](https://www.youtube.com/watch?v=LxTLfbD7t5I)\
+**Error Message is Part of the Virus**, if you get an "error message" that means it worked.
 ```
 REM AUTHOR: Eddie Devine
 REM TARGET: Windows 10
