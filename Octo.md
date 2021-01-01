@@ -1,3 +1,4 @@
+Creates a .txt file in the user profile directory, writes some stuff in it, saves it, opens cmd, fullscreens, reads in the text file, deletes the text file.
 ```
 REM AUTHOR: Eddie Devine
 REM TARGET: Windows 10
