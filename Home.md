@@ -1,2 +1,2 @@
-<h1>GO TO THE PAYLOADS PAGE</h1>
+#GO TO THE PAYLOADS PAGE
 [LINK](https://github.com/Trig7/Ducky-Scripts/wiki/Payloads)
